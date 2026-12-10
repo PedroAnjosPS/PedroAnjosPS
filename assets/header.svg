@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-label="Pedro dos Anjos - Desenvolvedor Back-end Java e Spring Boot" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070d1a"/>
+      <stop offset=".55" stop-color="#0f2230"/>
+      <stop offset="1" stop-color="#16392d"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" opacity=".22"/>
+    </pattern>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".75">
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .t{font-family:'Press Start 2P','Courier New',Courier,monospace;font-weight:bold}
+    .tw{animation:tw 3s steps(2) infinite}
+    .tw2{animation:tw 4.2s steps(2) infinite .8s}
+    .tw3{animation:tw 2.6s steps(2) infinite 1.6s}
+    @keyframes tw{0%,100%{opacity:1}50%{opacity:.15}}
+    .blink{animation:bl 1.1s steps(1) infinite}
+    @keyframes bl{0%,60%{opacity:1}61%,100%{opacity:0}}
+    .fairy{animation:fl 6s ease-in-out infinite}
+    @keyframes fl{0%,100%{transform:translate(0,0)}25%{transform:translate(14px,-8px)}50%{transform:translate(26px,2px)}75%{transform:translate(10px,8px)}}
+    .glow{animation:gl 1.4s ease-in-out infinite alternate}
+    @keyframes gl{from{opacity:.35}to{opacity:.9}}
+  </style>
+
+  <!-- céu -->
+  <rect width="860" height="240" fill="url(#sky)"/>
+
+  <!-- estrelas -->
+  <g fill="#f3e9c6">
+    <rect class="tw" x="42" y="28" width="2" height="2"/>
+    <rect class="tw2" x="118" y="62" width="2" height="2"/>
+    <rect class="tw3" x="196" y="22" width="3" height="3"/>
+    <rect class="tw" x="262" y="74" width="2" height="2"/>
+    <rect class="tw2" x="318" y="36" width="2" height="2"/>
+    <rect class="tw3" x="548" y="30" width="2" height="2"/>
+    <rect class="tw" x="604" y="70" width="3" height="3"/>
+    <rect class="tw2" x="676" y="24" width="2" height="2"/>
+    <rect class="tw3" x="722" y="88" width="2" height="2"/>
+    <rect class="tw" x="790" y="46" width="2" height="2"/>
+    <rect class="tw2" x="824" y="96" width="2" height="2"/>
+    <rect class="tw3" x="88" y="104" width="2" height="2"/>
+    <rect class="tw" x="470" y="18" width="2" height="2"/>
+  </g>
+
+  <!-- lua em pixel art -->
+  <g fill="#f3e9c6">
+    <rect x="758" y="30" width="16" height="4"/>
+    <rect x="754" y="34" width="24" height="4"/>
+    <rect x="750" y="38" width="28" height="16"/>
+    <rect x="754" y="54" width="24" height="4"/>
+    <rect x="758" y="58" width="16" height="4"/>
+  </g>
+  <rect x="766" y="34" width="16" height="24" fill="#0b1824"/>
+  <rect x="762" y="38" width="20" height="16" fill="#0b1824"/>
+
+  <!-- colinas distantes + castelo -->
+  <path fill="#12291f" d="M0 240V176H32V170H72V164H112V158H150V164H188V170H232V164H270V156H312V150H350V156H392V164H440V170H486V164H520V158H560V152H600V146H640V140H690V146H730V152H770V160H812V166H860V240Z"/>
+  <g fill="#0e2119">
+    <rect x="640" y="104" width="12" height="36"/>
+    <rect x="652" y="116" width="40" height="24"/>
+    <rect x="692" y="98" width="14" height="42"/>
+    <rect x="664" y="108" width="16" height="8"/>
+    <rect x="640" y="100" width="4" height="4"/><rect x="648" y="100" width="4" height="4"/>
+    <rect x="692" y="94" width="4" height="4"/><rect x="702" y="94" width="4" height="4"/>
+    <rect x="664" y="104" width="4" height="4"/><rect x="676" y="104" width="4" height="4"/>
+  </g>
+  <rect class="glow" x="697" y="108" width="4" height="6" fill="#d4af37"/>
+  <rect class="glow" x="644" y="114" width="4" height="6" fill="#d4af37"/>
+
+  <!-- colinas próximas -->
+  <path fill="#0f2019" d="M0 240V198H44V192H96V186H140V192H184V200H236V206H300V210H560V204H612V198H664V192H716V186H760V192H808V198H860V240Z"/>
+  <path fill="#5fbf6b" opacity=".35" d="M0 198H44V192H96V186H140V192H184V200H236V206H300V210H560V204H612V198H664V192H716V186H760V192H808V198H860V200H808V194H760V188H716V194H664V200H612V206H560V212H300V208H236V202H184V194H140V188H96V194H44V200H0Z"/>
+
+  <!-- pinheiros -->
+  <g fill="#0a1812">
+    <path d="M58 192h12v-8h-4v-6h-2v-6h-2v6h-2v6h-4v8z"/>
+    <path d="M790 192h12v-8h-4v-6h-2v-6h-2v6h-2v6h-4v8z"/>
+    <path d="M812 198h12v-10h-4v-6h-2v-8h-2v8h-2v6h-4v10z"/>
+  </g>
+
+  <!-- fadinha flutuante -->
+  <g class="fairy">
+    <rect class="glow" x="92" y="118" width="10" height="10" fill="#9fe7ff" opacity=".5"/>
+    <rect x="95" y="121" width="4" height="4" fill="#e9fbff"/>
+    <rect x="89" y="117" width="4" height="4" fill="#9fe7ff" opacity=".7"/>
+    <rect x="101" y="117" width="4" height="4" fill="#9fe7ff" opacity=".7"/>
+  </g>
+
+  <!-- espada em pixel art -->
+  <g transform="translate(140 50)">
+    <rect x="8" y="0" width="4" height="4" fill="#cfe3ef"/>
+    <rect x="6" y="4" width="8" height="34" fill="#cfe3ef"/>
+    <rect x="10" y="4" width="4" height="34" fill="#8fb1c4"/>
+    <rect x="0" y="38" width="20" height="4" fill="#3d6fd1"/>
+    <rect x="2" y="36" width="4" height="2" fill="#3d6fd1"/>
+    <rect x="14" y="36" width="4" height="2" fill="#3d6fd1"/>
+    <rect x="8" y="42" width="4" height="12" fill="#5a3b8a"/>
+    <rect x="6" y="54" width="8" height="4" fill="#d4af37"/>
+  </g>
+
+  <!-- título -->
+  <text class="t" x="433" y="83" text-anchor="middle" font-size="40" letter-spacing="4" fill="#3a2a06">PEDRO DOS ANJOS</text>
+  <text class="t" x="430" y="80" text-anchor="middle" font-size="40" letter-spacing="4" fill="#d4af37">PEDRO DOS ANJOS</text>
+  <text class="t" x="430" y="112" text-anchor="middle" font-size="15" letter-spacing="2" fill="#f3e9c6">DESENVOLVEDOR BACK-END · JAVA &amp; SPRING BOOT</text>
+
+  <!-- caixa de diálogo -->
+  <rect x="250" y="130" width="360" height="40" fill="#0b1410" opacity=".85"/>
+  <rect x="252" y="132" width="356" height="36" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <text class="t" x="430" y="155" text-anchor="middle" font-size="13" letter-spacing="1" fill="#9fb39a">Fatec Rio Preto · ETEC · Brasil</text>
+  <text class="t blink" x="430" y="196" text-anchor="middle" font-size="13" letter-spacing="3" fill="#f3e9c6">▶ PRESS START</text>
+
+  <!-- símbolos de controle (canto) -->
+  <g transform="translate(24 20)" fill="none" stroke-width="2" opacity=".9">
+    <path d="M7 0L14 12H0Z" stroke="#4fd1a5"/>
+    <circle cx="27" cy="7" r="6" stroke="#ff6b6b"/>
+    <path d="M38 1l12 12M50 1L38 13" stroke="#7aa7ff"/>
+    <rect x="56" y="1" width="12" height="12" stroke="#ff8ad8"/>
+  </g>
+
+  <!-- CRT -->
+  <rect width="860" height="240" fill="url(#scan)"/>
+  <rect width="860" height="240" fill="url(#vignette)"/>
+  <rect x="1" y="1" width="858" height="238" fill="none" stroke="#d4af37" stroke-width="2"/>
+</svg>

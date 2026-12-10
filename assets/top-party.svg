@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-label="PARTY · COLABORAÇÃO" shape-rendering="crispEdges">
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".18"/></pattern><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10201a"/><stop offset="1" stop-color="#0b1410"/></linearGradient></defs>
+<style>.t{font-family:'Press Start 2P','Courier New',Courier,monospace;}</style>
+<rect x="0" y="0" width="420" height="250" fill="#0b1410"/><rect x="4" y="4" width="412" height="242" fill="url(#bg)"/><rect x="6" y="6" width="408" height="238" fill="none" stroke="#d4af37" stroke-width="3"/>
+<rect x="12" y="12" width="396" height="226" fill="none" stroke="#6b5414" stroke-width="1"/>
+<rect x="3" y="3" width="8" height="8" fill="#d4af37"/><rect x="409" y="3" width="8" height="8" fill="#d4af37"/><rect x="3" y="239" width="8" height="8" fill="#d4af37"/><rect x="409" y="239" width="8" height="8" fill="#d4af37"/><text class="t" x="24" y="40" fill="#d4af37" font-size="13" font-weight="bold" text-anchor="start">□</text>
+<text class="t" x="44" y="40" fill="#d4af37" font-size="13" font-weight="bold" text-anchor="start">PARTY · COLABORAÇÃO</text>
+<rect x="24" y="48" width="372" height="2" fill="#6b5414"/><text class="t" x="396" y="230" fill="#9fb39a" font-size="9" font-weight="normal" text-anchor="end">☺ devs  ★ estrelas  ⑂ forks</text>
+<path d="M28 65h2l4 4v2l-4 4h-2l-4-4v-2z" fill="#d4af37"/><rect x="28" y="67" width="2" height="2" fill="#ffffff"/>
+<text class="t" x="40" y="74" fill="#f3e9c6" font-size="11" font-weight="normal" text-anchor="start">site-waterlife-aquarismo</text>
+<text class="t" x="300" y="74" fill="#d4af37" font-size="11" font-weight="bold" text-anchor="end">☺3</text>
+<text class="t" x="348" y="74" fill="#d4af37" font-size="11" font-weight="bold" text-anchor="end">★1</text>
+<text class="t" x="396" y="74" fill="#d4af37" font-size="11" font-weight="bold" text-anchor="end">⑂2</text>
+<path d="M28 93h2l4 4v2l-4 4h-2l-4-4v-2z" fill="#d4af37"/><rect x="28" y="95" width="2" height="2" fill="#ffffff"/>
+<text class="t" x="40" y="102" fill="#f3e9c6" font-size="11" font-weight="normal" text-anchor="start">projeto_interdisciplinar-Se…</text>
+<text class="t" x="300" y="102" fill="#d4af37" font-size="11" font-weight="bold" text-anchor="end">☺3</text>
+<text class="t" x="348" y="102" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">★0</text>
+<text class="t" x="396" y="102" fill="#d4af37" font-size="11" font-weight="bold" text-anchor="end">⑂1</text>
+<path d="M28 121h2l4 4v2l-4 4h-2l-4-4v-2z" fill="#5fbf6b"/><rect x="28" y="123" width="2" height="2" fill="#ffffff"/>
+<text class="t" x="40" y="130" fill="#f3e9c6" font-size="11" font-weight="normal" text-anchor="start">BattleTanks</text>
+<text class="t" x="300" y="130" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">☺1</text>
+<text class="t" x="348" y="130" fill="#d4af37" font-size="11" font-weight="bold" text-anchor="end">★1</text>
+<text class="t" x="396" y="130" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">⑂0</text>
+<path d="M28 149h2l4 4v2l-4 4h-2l-4-4v-2z" fill="#5fbf6b"/><rect x="28" y="151" width="2" height="2" fill="#ffffff"/>
+<text class="t" x="40" y="158" fill="#f3e9c6" font-size="11" font-weight="normal" text-anchor="start">html_css</text>
+<text class="t" x="300" y="158" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">☺1</text>
+<text class="t" x="348" y="158" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">★0</text>
+<text class="t" x="396" y="158" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">⑂0</text>
+<path d="M28 177h2l4 4v2l-4 4h-2l-4-4v-2z" fill="#5fbf6b"/><rect x="28" y="179" width="2" height="2" fill="#ffffff"/>
+<text class="t" x="40" y="186" fill="#f3e9c6" font-size="11" font-weight="normal" text-anchor="start">chess-system-java</text>
+<text class="t" x="300" y="186" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">☺1</text>
+<text class="t" x="348" y="186" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">★0</text>
+<text class="t" x="396" y="186" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">⑂0</text>
+<path d="M28 205h2l4 4v2l-4 4h-2l-4-4v-2z" fill="#5fbf6b"/><rect x="28" y="207" width="2" height="2" fill="#ffffff"/>
+<text class="t" x="40" y="214" fill="#f3e9c6" font-size="11" font-weight="normal" text-anchor="start">management-system-FX</text>
+<text class="t" x="300" y="214" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">☺1</text>
+<text class="t" x="348" y="214" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">★0</text>
+<text class="t" x="396" y="214" fill="#9fb39a" font-size="11" font-weight="bold" text-anchor="end">⑂0</text>
+<rect x="4" y="4" width="412" height="242" fill="url(#scan)" pointer-events="none"/>
+</svg>

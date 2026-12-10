@@ -1,49 +1,106 @@
 <p align="center">
-  <img
-    src="./assets/foto_perfil.png"
-    width="150"
-    height="150"
-    style="border-radius: 50%;"
-    alt="Minha foto de perfil"
-  >
+  <img src="./assets/header.svg" width="100%" alt="Pedro dos Anjos — Desenvolvedor Back-end · Java & Spring Boot">
 </p>
-
-<h1 align="center">Olá! Eu sou o Pedro dos Anjos 👋</h1>
 
 <p align="center">
-  🎓 Sou estudante de Informática para Negócios na Fatec Rio Preto<br>
-  💻 Desenvolvedor em formação, com foco em Java e Spring Boot
+  <img src="./assets/foto_perfil.png" width="110" height="110" alt="Foto de perfil do Pedro dos Anjos">
 </p>
 
-## 🛠️ Tecnologias
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-Aberto%20a%20oportunidades-5fbf6b?style=for-the-badge&labelColor=0b1410" alt="Aberto a oportunidades">
+  <img src="https://img.shields.io/badge/CLASSE-Back--end%20Java-d4af37?style=for-the-badge&labelColor=0b1410" alt="Back-end Java">
+  <img src="https://img.shields.io/badge/BASE-S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP-f3e9c6?style=for-the-badge&labelColor=0b1410" alt="São José do Rio Preto, SP">
+</p>
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+---
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+### 📜 Sobre o jogador
 
-### Banco de dados
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+> Sou **técnico em Desenvolvimento de Sistemas (ETEC)** e curso **Informática para Negócios na Fatec Rio Preto**.
+> Meu foco é o **back-end com Java e Spring Boot**: crio APIs REST, modelo bancos de dados relacionais e uso persistência com JPA/Hibernate.
+> Já desenvolvi projetos em **C#, PHP e JavaScript**, fiz um **TCC em equipe** e até um **jogo em GameMaker**.
+> Gosto de entender o problema de negócio antes de escrever a primeira linha de código.
 
-### Ferramentas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<table>
+  <tr>
+    <td>△ <b>Missão principal</b></td>
+    <td>Conquistar minha primeira vaga como desenvolvedor back-end (estágio ou júnior)</td>
+  </tr>
+  <tr>
+    <td>○ <b>Missão atual</b></td>
+    <td>Aprofundar Spring Boot: APIs REST, JPA/Hibernate, testes e Docker</td>
+  </tr>
+  <tr>
+    <td>✕ <b>Habilidade especial</b></td>
+    <td>Unir a visão de negócios com a técnica: sistemas que resolvem problemas reais</td>
+  </tr>
+  <tr>
+    <td>□ <b>Fora do código</b></td>
+    <td>Jogos da Nintendo, retrô de PS1 e (principalmente) explorar Hyrule</td>
+  </tr>
+</table>
 
-## 📖 Atualmente estudando
+---
 
-- Java e Spring Boot
-- APIs REST
-- JPA / Hibernate
-- Bancos de dados e SQL
-- React
-- Docker
+### 📊 Dashboard
+
+<p align="center">
+  <img src="./assets/stats.svg" width="49%" alt="Status do jogador: projetos, commits, estrelas, forks e seguidores">
+  <img src="./assets/languages.svg" width="49%" alt="Linguagens mais utilizadas">
+</p>
+<p align="center">
+  <img src="./assets/top-commits.svg" width="49%" alt="Projetos com mais commits">
+  <img src="./assets/top-party.svg" width="49%" alt="Projetos com mais colaboradores, estrelas e forks">
+</p>
+
+<p align="center"><sub>⏳ Estatísticas geradas automaticamente todos os dias por um programa em <b>Java 21</b> (<a href="./scripts/ProfileStats.java">scripts/ProfileStats.java</a>) via GitHub Actions.</sub></p>
+
+---
+
+### 🗡️ Arsenal
+
+| Classe | Equipamentos |
+| :-- | :-- |
+| **Back-end** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Hibernate](https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
+| **Front-end** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GameMaker](https://img.shields.io/badge/GameMaker-71B417?style=flat-square&logo=gamemaker&logoColor=white) |
+
+---
+
+### 🏰 Projetos em destaque
+
+| Projeto | O que é | Stack |
+| :-- | :-- | :-- |
+| 📚 [**library-api**](https://github.com/PedroAnjosPS/library-api) | API REST de biblioteca, com boas práticas de persistência e consultas JPQL | Java · Spring Boot · JPA · PostgreSQL |
+| 🛒 [**produtos-api-spring-boot**](https://github.com/PedroAnjosPS/produtos-api-spring-boot) | API de produtos construída no curso Spring Boot Expert | Java · Spring Boot |
+| 🖥️ [**management-system-FX**](https://github.com/PedroAnjosPS/management-system-FX) | Sistema desktop de gestão com padrão DAO e lambdas | Java · JavaFX · JDBC |
+| 🛍️ [**conecferta**](https://github.com/PedroAnjosPS/conecferta) | Vitrine virtual de produtos com links de afiliados (Mercado Livre e Shopee) | JavaScript |
+| 🎌 [**Yume (TCC ETEC)**](https://github.com/PedroAnjosPS/projetoTCC_Etec_Yume_2024) | Site de classificação e listagem de animes, feito em equipe de 3 pessoas | PHP · MySQL |
+| 🎮 [**BattleTanks**](https://github.com/PedroAnjosPS/BattleTanks) | Meu primeiro jogo, feito com GameMaker Studio | GameMaker Language |
+
+---
+
+### 🗺️ Mapa de missões
+
+- [x] Fundamentos de Java e POO
+- [x] JDBC e padrão DAO
+- [x] APIs REST com Spring Boot
+- [ ] JPA / Hibernate avançado ⟵ *você está aqui*
+- [ ] Testes automatizados (JUnit e Mockito)
+- [ ] Docker e deploy em nuvem
+- [ ] React integrado a APIs Spring
+
+---
+
+<p align="center">
+  <sub>💾 <i>Obrigado por visitar! Deseja salvar o progresso?</i> &nbsp;▶ <a href="https://github.com/PedroAnjosPS?tab=repositories"><b>Ver repositórios</b></a> &nbsp;·&nbsp; <a href="https://github.com/PedroAnjosPS"><b>Seguir</b></a></sub>
+</p>
+
+<!--
+  💼 Dica: adicione aqui seus links de contato (LinkedIn, e-mail, portfólio). Eles fazem muita diferença para recrutadores. Exemplo:
+  <p align="center">
+    <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+    <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/E--mail-d4af37?style=for-the-badge&logo=gmail&logoColor=0b1410"></a>
+  </p>
+-->
