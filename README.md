@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-Aberto%20a%20oportunidades-5fbf6b?style=for-the-badge&labelColor=0b1410" alt="Estagiário de Suporte N2 na Consumer">
+  <img src="https://img.shields.io/badge/STATUS-Estagi%C3%A1rio%20de%20Suporte%20N2%20na%20Consumer-5fbf6b?style=for-the-badge&labelColor=0b1410" alt="Estagiário de Suporte N2 na Consumer">
   <img src="https://img.shields.io/badge/OBJETIVO-Back--end%20Java-d4af37?style=for-the-badge&labelColor=0b1410" alt="Desenvolvedor Back-end">
   <img src="https://img.shields.io/badge/CIDADE-S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP-f3e9c6?style=for-the-badge&labelColor=0b1410" alt="São José do Rio Preto, SP">
 </p>
