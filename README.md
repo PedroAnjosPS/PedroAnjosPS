@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-Aberto%20a%20oportunidades-5fbf6b?style=for-the-badge&labelColor=0b1410" alt="Aberto a oportunidades">
-  <img src="https://img.shields.io/badge/CLASSE-Back--end%20Java-d4af37?style=for-the-badge&labelColor=0b1410" alt="Back-end Java">
-  <img src="https://img.shields.io/badge/BASE-S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP-f3e9c6?style=for-the-badge&labelColor=0b1410" alt="São José do Rio Preto, SP">
+  <img src="https://img.shields.io/badge/STATUS-Aberto%20a%20oportunidades-5fbf6b?style=for-the-badge&labelColor=0b1410" alt="Estagiário de Suporte N2 na Consumer">
+  <img src="https://img.shields.io/badge/OBJETIVO-Back--end%20Java-d4af37?style=for-the-badge&labelColor=0b1410" alt="Desenvolvedor Back-end">
+  <img src="https://img.shields.io/badge/CIDADE-S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP-f3e9c6?style=for-the-badge&labelColor=0b1410" alt="São José do Rio Preto, SP">
 </p>
 
 ---
@@ -17,18 +17,19 @@
 ### 📜 Sobre o jogador
 
 > Sou **técnico em Desenvolvimento de Sistemas (ETEC)** e curso **Informática para Negócios na Fatec Rio Preto**.
-> Meu foco é o **back-end com Java e Spring Boot**: crio APIs REST, modelo bancos de dados relacionais e uso persistência com JPA/Hibernate.
-> Já desenvolvi projetos em **C#, PHP e JavaScript**, fiz um **TCC em equipe** e até um **jogo em GameMaker**.
+> Meu foco é o **desenvolvimento back-end com Java/Spring Boot e demais linguagens**: crio APIs REST, 
+> modelo bancos de dados relacionais e uso persistência com JPA/Hibernate.
+> Já desenvolvi projetos em **Java, C#, PHP e JavaScript**, fiz um **TCC em equipe** e até um **jogo no GameMaker**.
 > Gosto de entender o problema de negócio antes de escrever a primeira linha de código.
 
 <table>
   <tr>
     <td>△ <b>Missão principal</b></td>
-    <td>Conquistar minha primeira vaga como desenvolvedor back-end (estágio ou júnior)</td>
+    <td>Desejo trabalhar na área de desenvolvimento de software, principalmente como desenvolvedor back-end</td>
   </tr>
   <tr>
     <td>○ <b>Missão atual</b></td>
-    <td>Aprofundar Spring Boot: APIs REST, JPA/Hibernate, testes e Docker</td>
+    <td>Aprofundar meu conhecimento em Spring Boot: APIs REST, JPA/Hibernate, arquiteturas de projetos, testes e Docker</td>
   </tr>
   <tr>
     <td>✕ <b>Habilidade especial</b></td>
@@ -36,7 +37,7 @@
   </tr>
   <tr>
     <td>□ <b>Fora do código</b></td>
-    <td>Jogos da Nintendo, retrô de PS1 e (principalmente) explorar Hyrule</td>
+    <td>Adoro videogames retros e atuais, franquias como Megaman, Zelda, The Last of Us, entre outras me cativam muito. Além disso gosto de ler livros e assistir a filmes e séries</td>
   </tr>
 </table>
 
