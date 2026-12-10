@@ -99,9 +99,9 @@
 
 ---
 
-### 📬 Iniciar conversa
+### 📬 Contatos
 
-> Procurando alguém para o seu time? Vamos conversar!
+> Segue meus contatos profissionais:
 
 <p>
   <a href="https://www.linkedin.com/in/pedro-henrique-dos-anjos-pereira-sanches-796686351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
