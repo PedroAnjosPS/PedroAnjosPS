@@ -12,6 +12,11 @@
   <img src="https://img.shields.io/badge/CIDADE-S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP-f3e9c6?style=for-the-badge&labelColor=0b1410" alt="São José do Rio Preto, SP">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-henrique-dos-anjos-pereira-sanches-796686351"><img src="https://img.shields.io/badge/LinkedIn-Pedro%20dos%20Anjos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1410" alt="LinkedIn"></a>
+  <a href="mailto:phpsanches@gmail.com"><img src="https://img.shields.io/badge/E--mail-phpsanches%40gmail.com-d4af37?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1410" alt="E-mail: phpsanches@gmail.com"></a>
+</p>
+
 ---
 
 ### 📜 Sobre o jogador
@@ -94,14 +99,17 @@
 
 ---
 
+### 📬 Iniciar conversa
+
+> Procurando alguém para o seu time? Vamos conversar!
+
+<p>
+  <a href="https://www.linkedin.com/in/pedro-henrique-dos-anjos-pereira-sanches-796686351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:phpsanches@gmail.com"><img src="https://img.shields.io/badge/phpsanches%40gmail.com-d4af37?style=for-the-badge&logo=gmail&logoColor=0b1410" alt="E-mail: phpsanches@gmail.com"></a>
+</p>
+
+---
+
 <p align="center">
   <sub>💾 <i>Obrigado por visitar! Deseja salvar o progresso?</i> &nbsp;▶ <a href="https://github.com/PedroAnjosPS?tab=repositories"><b>Ver repositórios</b></a> &nbsp;·&nbsp; <a href="https://github.com/PedroAnjosPS"><b>Seguir</b></a></sub>
 </p>
-
-<!--
-  💼 Dica: adicione aqui seus links de contato (LinkedIn, e-mail, portfólio). Eles fazem muita diferença para recrutadores. Exemplo:
-  <p align="center">
-    <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-    <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/E--mail-d4af37?style=for-the-badge&logo=gmail&logoColor=0b1410"></a>
-  </p>
--->
